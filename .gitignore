@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+backend/.env
+env/
+frontend/node_modules/
+backend/media/
